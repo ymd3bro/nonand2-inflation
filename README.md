@@ -1,10 +1,13 @@
 # Nonand2 Inflation
 
+**[ダウンロード](../../releases)** ｜ [入れ方](#入れ方) ｜ [設定](#設定) ｜ [ゲームの Steam ページ](https://store.steampowered.com/app/3942480/)
+
+**English:** Unofficial number-inflation mod (prototype, BepInEx plugin: HP, SAN, attack and damage grow with level) for the single-player Steam game *The NOexistenceN of Morphean Paradox : The Forest of Silver Shallots* (不/存在的逐梦者：银葱之森, app ID 3942480). Documentation is in Japanese.
+
 『存在/しない逐夢者：銀葱の森』の戦闘数値を、崩壊:スターレイルのようにインフレさせる BepInEx 6 (IL2CPP) プラグインです。
 敵も味方も HP・SAN・攻撃力・ダメージが大きくなり、レベルが上がるほど伸びます。
 
 非公式のツールです。ゲームの開発元・販売元とは関係ありません。
-Unofficial number-inflation mod for the Steam game with app ID 3942480. Documentation is in Japanese.
 
 ## 状態
 
