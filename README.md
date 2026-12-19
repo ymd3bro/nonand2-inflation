@@ -101,6 +101,6 @@ SDK が PATH に無い場合は `-Dotnet 'C:\path\to\dotnet.exe'` を付けま�
 
 同じゲーム用の MOD です。それぞれ独立していて、片方だけでも使えます。
 
-- [nonand2-dialog-keys](https://github.com/ymd3bro/nonand2-dialog-keys) … 会話の選択肢を数字キーで選ぶ、キー設定、敵レベル表示などのプラグイン
+- [nonand2-dialog-keys](https://github.com/ymd3bro/nonand2-dialog-keys) … 会話の選択肢を数字キーで選ぶ、キー設定、敵レベルや依頼の推奨Lv の表示などのプラグイン
 - [nonand2-trainer](https://github.com/ymd3bro/nonand2-trainer) … シングルプレイ用のトレーナー
 - [nonand2-jp-patch](https://github.com/ymd3bro/nonand2-jp-patch) … 非公式の日本語化パッチ
