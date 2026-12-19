@@ -14,7 +14,7 @@ Unofficial number-inflation mod for the Steam game with app ID 3942480. Document
 
 ## ダウンロード
 
-ビルド済みファイルは [Releases](https://github.com/ymd3bro/-/releases) の `nonand2-inflation-*.zip` です。
+ビルド済みファイルは [Releases](https://github.com/ymd3bro/nonand2-inflation/releases) の `nonand2-inflation-*.zip` です。
 
 ## 入れ方
 
